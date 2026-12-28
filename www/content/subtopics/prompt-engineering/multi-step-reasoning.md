@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Multi-Step Reasoning
 weight: 100
 description: Multi-Step Reasoning is a technique where the model is guided to decompose complex tasks into sequential, logical steps to arrive at a solution incrementally.

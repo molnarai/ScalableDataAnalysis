@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Iterative Refinement
 weight: 110
 description: Iterative Refinement is a technique where the model repeatedly revises its output based on feedback or additional reasoning steps to improve accuracy and alignment with the desired result.

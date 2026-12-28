@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Personas
 weight: 50
 description: Using Personas is a technique where the model is instructed to adopt a specific identity, perspective, or role to tailor its responses to a given task.

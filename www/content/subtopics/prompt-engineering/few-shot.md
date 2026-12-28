@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Few-Shot Prompting
 weight: 60
 description: Few-Shot Prompting is a technique where the model is provided with a few examples of input-output pairs within the prompt to guide its behavior on a task.

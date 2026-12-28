@@ -1,4 +1,5 @@
 ---
+draft: true
 title: How does Prompt Engineering work?
 weight: 7
 description: Prompt engineering works for large language models (LLMs) by leveraging their underlying architecture, training data, and contextual learning capabilities to guide their outputs toward desired results.

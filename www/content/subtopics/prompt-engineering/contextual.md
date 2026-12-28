@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Contextual Prompting
 weight: 40
 description: Contextual Prompting is a technique where additional context is strategically incorporated into the input prompt to guide the model's response toward a desired outcome. 

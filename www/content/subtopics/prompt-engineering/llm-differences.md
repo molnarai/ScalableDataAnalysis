@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Differences between LLM Families
 weight: 210
 description: Prompt engineering is not the same for all large language models (LLMs) because the effectiveness of prompting techniques depends on the model's architecture, training data, and inherent capabilities.

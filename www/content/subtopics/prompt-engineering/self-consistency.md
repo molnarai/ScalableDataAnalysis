@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Self-Consistency
 weight: 30
 description: Self-Consistency is a technique where multiple reasoning paths are sampled for a given prompt, and the final output is determined by selecting the most consistent answer among them.

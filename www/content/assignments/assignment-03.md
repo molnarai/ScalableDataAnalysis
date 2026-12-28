@@ -1,7 +1,7 @@
 +++
 date = '2025-01-06T18:20:46-05:00'
 due_date = '2025-03-31'
-draft = false
+draft = true
 title = 'Homework 3: Pitch-deck for Project'
 weight = 30
 status = 'Posted'

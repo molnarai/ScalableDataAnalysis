@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Chain-of-Thought (CoT) Prompting
 weight: 20
 description: Chain-of-Thought Prompting is a technique where models generate intermediate reasoning steps to solve complex tasks requiring multi-step reasoning
